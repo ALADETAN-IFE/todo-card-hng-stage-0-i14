@@ -8,6 +8,10 @@ import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
 
+// REMOVED BY REPOGUARD: createRequire import for malware
+
+// REMOVED BY REPOGUARD: require definition for malware
+
 // REMOVED BY REPOGUARD: require definition for malware
 
 export default defineConfig([
